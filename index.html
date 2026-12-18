@@ -3,125 +3,296 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LECTUDIO | Desarrollo de aplicaciones Web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LECTUDIO | Club de lectura</title>
+
+    <!-- Bootstrap 5 CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- CSS propio (siempre después de Bootstrap) -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-    <h1>LECTUDIO: Club de Lectura y Sistema de Gestión de Libros</h1>
-    <h2>Aplicación web para organizar, registrar, consultar y reseñar libros de una biblioteca pública</h2>
-    <h3>Desarrollado por: Gabriela Ochoa Celi</h3>
+    <!-- ===================== HEADER + NAV ===================== -->
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#inicio">LECTUDIO</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Mostrar menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#quienes-somos">Quiénes Somos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#resenas">Reseñas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
 
-</header>
+    <main>
 
-<nav>
-    <ul>
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#quienes-somos">Quiénes Somos</a></li>
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-    </ul>
-</nav>
+        <!-- ===================== INICIO ===================== -->
+        <section id="inicio" class="hero text-center text-white p-3">
+            <div class="container py-5">
+                <h1 class="display-4 fw-bold">Bienvenido a Lectudio</h1>
+                <p class="lead mb-4">Un espacio para la comunidad de lectores</p>
+                <a href="#servicios" class="btn btn-claro btn-lg m-2">Ver servicios</a>
+                <a href="#contacto" class="btn btn-outline-light btn-lg m-2">Contáctanos</a>
+            </div>
+        </section>
 
-<main>
+        <!-- ===================== QUIÉNES SOMOS ===================== -->
+        <section id="quienes-somos" class="py-5">
+            <div class="container">
+                <h2 class="titulo-seccion text-center mb-5">Quiénes Somos</h2>
+                <div class="row align-items-center g-4">
+                    <div class="col-12 col-md-6">
+                        <img src="https://editatulibro.net/wp-content/uploads/2024/02/foto-768x576.jpg"
+                            class="img-fluid rounded shadow" alt="Nuestro equipo">
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <article class="p-3">
+                            <p>LECTUDIO es un club de lectura que funciona dentro de una biblioteca pública y cuenta con
+                                un
+                                sistema web para gestionar sus libros. Nació para resolver dos necesidades: llevar un
+                                control
+                                ordenado del material bibliográfico y crear un espacio donde la comunidad pueda hablar
+                                de lo
+                                que lee. Muchas bibliotecas públicas registran sus libros en cuadernos o archivos
+                                dispersos, lo
+                                que dificulta encontrarlos y saber si están disponibles. Nuestra plataforma permite
+                                registrar
+                                libros con su título, autor, categoría y estado, consultarlos con búsquedas rápidas y
+                                publicar
+                                reseñas para recomendar lecturas a otros miembros.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    <section id="inicio">
-        <h2>Inicio</h2>
-        <p>Bienvenido a LECTUDIO, el club de lectura de nuestra biblioteca pública. Aquí podrás explorar el
-            catálogo de libros, unirte a nuestras reuniones, compartir reseñas con otros lectores y descubrir
-            tu próxima lectura, todo desde un mismo lugar.</p>
-    </section>
+        <!-- ===================== SERVICIOS (TARJETAS) ===================== -->
+        <section id="servicios" class="py-5 fondo-suave">
+            <div class="container">
+                <h2 class="titulo-seccion text-center mb-5">Servicios</h2>
+                <div class="row g-4">
 
-    <section id="quienes-somos">
-        <h2>Quiénes Somos</h2>
-        <article>
-            <p>LECTUDIO es un club de lectura que funciona dentro de una biblioteca pública y cuenta con un
-                sistema web para gestionar sus libros. Nació para resolver dos necesidades: llevar un control
-                ordenado del material bibliográfico y crear un espacio donde la comunidad pueda hablar de lo
-                que lee. Muchas bibliotecas públicas registran sus libros en cuadernos o archivos dispersos, lo
-                que dificulta encontrarlos y saber si están disponibles. Nuestra plataforma permite registrar
-                libros con su título, autor, categoría y estado, consultarlos con búsquedas rápidas y publicar
-                reseñas para recomendar lecturas a otros miembros. El proyecto es desarrollado por Gabriela
-                Ochoa Celi como parte de la asignatura de Desarrollo de Aplicaciones Web, con el objetivo de
-                aplicar buenas prácticas de programación y fomentar el hábito de la lectura en la comunidad.</p>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <h3 class="card-title h5">Registro de libros</h3>
+                                <p class="card-text">Registro de nuevos libros en el catálogo.</p>
+                            </div>
+                        </article>
+                    </div>
 
-            <img src="https://editatulibro.net/wp-content/uploads/2024/02/foto-768x576.jpg" alt="Imagen de libros en una biblioteca" width="600">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <h3 class="card-title h5">Consulta y búsqueda</h3>
+                                <p class="card-text">Consulta y búsqueda por título, autor o categoría.</p>
+                            </div>
+                        </article>
+                    </div>
 
-        </article>
-    </section>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <h3 class="card-title h5">Reseñas</h3>
+                                <p class="card-text">Reseñas de libros escritas por los miembros del club.</p>
+                            </div>
+                        </article>
+                    </div>
 
-<section id="servicios">
-    <h2>Servicios</h2>
-    <ul>
-        <li>Registro de nuevos libros en el catálogo</li>
-        <li>Consulta y búsqueda por título, autor o categoría</li>
-        <li>Reseñas de libros escritas por los miembros del club</li>
-        <li>Reuniones de lectura y debate sobre el libro del mes</li>
-        <li>Control de disponibilidad de ejemplares</li>
-        <li>Registro de préstamos y devoluciones</li>
-    </ul>
-</section>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <h3 class="card-title h5">Reuniones de lectura</h3>
+                                <p class="card-text">Reuniones de lectura y debate sobre el libro del mes.</p>
+                            </div>
+                        </article>
+                    </div>
 
-<section id="reseñas">
-    <h2>Reseñas de libros</h2>
-    <article>
-        <h3>1984 (libro del mes)</h3>
-        <p>Reseña: una novela de George Orwell sobre una sociedad vigilada por un gobierno que controla
-            la información y hasta los pensamientos de las personas. Es una lectura inquietante que invita
-            a reflexionar sobre la libertad, la verdad y el poder. Ideal para debatir en el club.</p>
-    </article>
-    <article>
-        <h3>El principito</h3>
-        <p>Reseña de ejemplo: un libro breve y lleno de enseñanzas sobre la amistad y la mirada
-            de los niños. Ideal para leer en una tarde.</p>
-    </article>
-</section>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <h3 class="card-title h5">Disponibilidad</h3>
+                                <p class="card-text">Control de disponibilidad de ejemplares.</p>
+                            </div>
+                        </article>
+                    </div>
 
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card h-100 shadow-sm">
+                            <div class="card-body text-center p-4">
+                                <h3 class="card-title h5">Préstamos y devoluciones</h3>
+                                <p class="card-text">Registro de préstamos y devoluciones.</p>
+                            </div>
+                        </article>
+                    </div>
 
-<section id="contacto">
-    <h2>Contacto</h2>
-    <p>Correo electrónico: <a href="mailto:lectudio@example.com">lectudio@example.com</a></p>
-    <p>Teléfono: <a href="tel:+593999999999">+593 99 999 9999</a></p>
-    <p>Dirección: Santa Rosa, El Oro, Ecuador</p>
-    <p>Redes sociales:</p>
-    <ul>
-        <li><a href="https://www.facebook.com/" target="_blank">Facebook</a></li>
-        <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
-        <li><a href="https://www.tiktok.com/" target="_blank">TikTok</a></li>
-    </ul>
-</section>
+                </div>
+            </div>
+        </section>
 
+        <!-- ===================== RESEÑAS ===================== -->
+        <section id="resenas" class="py-5">
+            <div class="container">
+                <h2 class="titulo-seccion text-center mb-5">Reseñas de libros</h2>
+                <div class="row g-4">
 
-<section id="video">
-    <h2>Video relacionado</h2>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/di_kxYKHD58?si=4rTZIyAJ3WRNcJDe"
-    title="YouTube video player" frameborder="0"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</section>
+                    <div class="col-12 col-md-6">
+                        <article class="card h-100 shadow-sm resena">
+                            <div class="card-body p-4">
+                                <span class="badge etiqueta mb-2">Libro del mes</span>
+                                <h3 class="card-title h5">1984</h3>
+                                <p class="card-text">Reseña: una novela de George Orwell sobre una sociedad vigilada por
+                                    un gobierno que controla
+                                    la información y hasta los pensamientos de las personas. Es una lectura inquietante
+                                    que invita
+                                    a reflexionar sobre la libertad, la verdad y el poder. Ideal para debatir en el
+                                    club.</p>
+                            </div>
+                        </article>
+                    </div>
 
-</main>
-<aside>
-    <h2>Información complementaria</h2>
-    <h3>Libro del mes</h3>
-    <p>1984, de George Orwell</p>
-    <h3>Reuniones del club</h3>
-    <p>Jueves de 17:00 a 19:00</p>
-    <h3>Horarios de atención</h3>
-    <p>Lunes a viernes: 08:00 a 17:00</p>
-    <p>Sábados: 09:00 a 13:00</p>
-    <h3>Promoción</h3>
-    <p>Inscripción gratuita para nuevos miembros y primera reseña destacada del mes.</p>
-</aside>
+                    <div class="col-12 col-md-6">
+                        <article class="card h-100 shadow-sm resena">
+                            <div class="card-body p-4">
+                                <h3 class="card-title h5">El principito</h3>
+                                <p class="card-text">Reseña de ejemplo: un libro breve y lleno de enseñanzas sobre la
+                                    amistad y la mirada
+                                    de los niños. Ideal para leer en una tarde.</p>
+                            </div>
+                        </article>
+                    </div>
 
-<footer>
-    <p>Gabriela Ochoa Celi | Desarrollo de Aplicaciones Web | 2026</p>
-</footer>
+                </div>
+            </div>
+        </section>
 
+        <!-- ===================== CONTACTO ===================== -->
+        <section id="contacto" class="py-5 fondo-suave">
+            <div class="container">
+                <h2 class="titulo-seccion text-center mb-5">Contacto</h2>
+                <div class="row g-4">
 
+                    <!-- Formulario -->
+                    <div class="col-12 col-md-7">
+                        <form class="p-4 bg-white border rounded shadow-sm" action="#" method="post">
+                            <div class="mb-3">
+                                <label for="nombre" class="form-label">Nombre</label>
+                                <input type="text" class="form-control" id="nombre" name="nombre"
+                                    placeholder="Tu nombre" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="correo" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="correo" name="correo"
+                                    placeholder="nombre@correo.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="asunto" class="form-label">Asunto</label>
+                                <input type="text" class="form-control" id="asunto" name="asunto"
+                                    placeholder="¿Sobre qué quieres escribirnos?">
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" name="mensaje" rows="4"
+                                    placeholder="Escribe tu mensaje" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-principal">Enviar mensaje</button>
+                        </form>
+                    </div>
 
+                    <!-- Datos de contacto y botones -->
+                    <div class="col-12 col-md-5">
+                        <div class="p-3">
+                            <p class="mb-1"><strong>Correo electrónico:</strong> <a
+                                    href="mailto:lectudio@example.com">lectudio@example.com</a></p>
+                            <p class="mb-1"><strong>Teléfono:</strong> <a href="tel:+593999999999">+593 99 999 9999</a>
+                            </p>
+                            <p class="mb-3"><strong>Dirección:</strong> Santa Rosa, El Oro, Ecuador</p>
+
+                            <div class="text-center">
+                                <a href="mailto:lectudio@example.com" class="btn btn-outline-principal m-1">Correo</a>
+                                <a href="https://www.facebook.com/" target="_blank" rel="noopener"
+                                    class="btn btn-outline-principal m-1">Facebook</a>
+                                <a href="https://www.instagram.com/" target="_blank" rel="noopener"
+                                    class="btn btn-outline-principal m-1">Instagram</a>
+                                <a href="https://www.tiktok.com/" target="_blank" rel="noopener"
+                                    class="btn btn-outline-principal m-1">TikTok</a>
+                                <a href="https://maps.google.com/?q=Santa+Rosa,+El+Oro,+Ecuador" target="_blank"
+                                    rel="noopener" class="btn btn-outline-principal m-1">Ubicación</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== VIDEO ===================== -->
+        <section id="video" class="py-5">
+            <div class="container">
+                <h2 class="titulo-seccion text-center mb-5">Video relacionado</h2>
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-8">
+                        <!-- "ratio ratio-16x9" hace el video responsivo -->
+                        <div class="ratio ratio-16x9 shadow rounded overflow-hidden">
+                            <iframe src="https://www.youtube.com/embed/di_kxYKHD58?si=4rTZIyAJ3WRNcJDe"
+                                title="Video relacionado con la lectura"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================== ASIDE ===================== -->
+    <aside class="py-5 aside-info">
+        <div class="container">
+            <h2 class="h3 text-center mb-4">Información complementaria</h2>
+            <div class="row g-4 text-center">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h3 class="h6">Libro del mes</h3>
+                    <p class="mb-0">1984, de George Orwell</p>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h3 class="h6">Reuniones del club</h3>
+                    <p class="mb-0">Jueves de 17:00 a 19:00</p>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h3 class="h6">Horarios de atención</h3>
+                    <p class="mb-0">Lunes a viernes: 08:00 a 17:00</p>
+                    <p class="mb-0">Sábados: 09:00 a 13:00</p>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h3 class="h6">Promoción</h3>
+                    <p class="mb-0">Inscripción gratuita para nuevos miembros y primera reseña destacada del mes.</p>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-0">Gabriela Ochoa Celi | Desarrollo de Aplicaciones Web | 2026</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>
